@@ -1,2 +1,15 @@
-# Word-Power-with-Vivek
-Interactive bilingual English vocabulary learning PWA
+# Word Power with Vivek
+Static HTML/CSS/JS prototype. Serve the repository root over HTTP or HTTPS (for example, python -m http.server 8000). For GitHub Pages, when the repository visibility and GitHub plan permit Pages, in Settings → Pages choose Deploy from a branch, main, /(root). All paths are relative. No API keys or build required. PWA offline shell and browser-local progress.
+## Initial prototype (v1; historical)
+24 vocabulary entries; 15 daily words rotate in five sets (not an unlimited feed). Norman Lewis introductory personality/root practice is independently written, not textbook reproduction. Verified newspaper archive: five entries from three articles; filters intentionally return empty states for unavailable sources. Film examples are original contextual sentences, not authentic movie dialogue. Missing references are explicitly marked and original practice remains available. Book cover uses a remote Gutenberg image where available; film title cards are placeholders for licensed posters. Source links appear within Learn.
+## Future extension
+Replace the rows/newspaper/refs arrays in data.js with a verified content API, maintaining stable word IDs, bilingual pipe-separated blocks, publication metadata and URL. Certificates and cross-device sync are not implemented.
+
+## Chapter-aligned expansion (v2)
+The separate chapters.js data file adds 90 original vocabulary practice entries (114 total). Learn → Norman Lewis opens 19 thematic chapter selections and 47 numbered session selections, plus introductory and concluding workshops. Chapter titles are paraphrased and exercises and selection of words are independent, not a verified complete reproduction of Lewis's vocabulary or its exact word order. Review sessions reuse earlier entries. Existing IDs, localStorage progress and XP are preserved. Words without a direct antonym display that clearly; antonym questions switch to a meaning question for such words. Chapter quiz uses only that chapter's words. New words without verified film/news/book references use clearly labeled original practice instead of fabricated references.
+
+## PDF-aligned learning sequence (v3)
+The user-provided 848-page Norman Lewis PDF is the source for 1,002 numbered entries extracted from the "Can you pronounce the words" lists, representing 979 distinct word/part-of-speech entries (1,041 total learning records including 62 legacy supplemental entries). The PDF page/session/word position is shown when studying in Norman Lewis. Review sessions 18, 37, 38, and 47 reuse earlier entries because they do not introduce numbered pronunciation lists. Introductory/concluding workshops remain independent practice. Hindi glosses are independently authored, not the original textbook definitions. Some phonetic respellings could not be recovered reliably and are flagged for reference to the supplied PDF. 173 records currently have contextual sentences; 868 have clearly identified word-recognition sentences instead; detailed roots and synonyms/antonyms for many new records remain to be curated. No source PDF is distributed with the site.
+
+## Regression tests
+From the repository root, run node tests/smoke.cjs. The test does not require external dependencies.
